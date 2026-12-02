@@ -1,4 +1,4 @@
- Persance
+# Persance
 
 A personal investing research platform: portfolio tracking, security analysis,
 a backtesting engine for low–medium frequency strategies, and an AI research
