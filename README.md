@@ -17,7 +17,6 @@ assistant — built to help you form your own opinions, not to make decisions fo
 - Recent, relevant news for each security
 
 ### Backtesting Engine
-- C++ core with a Python strategy API (pybind11)
 - Designed for low–medium frequency strategies (daily/hourly bars)
 - Models commissions, slippage, and rebalancing
 - Guards against look-ahead bias; supports walk-forward / out-of-sample testing
